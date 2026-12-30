@@ -1,0 +1,14 @@
+name: Second Workflow
+on:  push
+
+jobs:
+    hello-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name : "Running"
+              run: echo "Second workflow is running"
+    bye-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name : "Completed"
+              run: echo "Second workflow is completed"
